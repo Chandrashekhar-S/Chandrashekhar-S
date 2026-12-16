@@ -12,7 +12,7 @@
 <img src="assets/banner.svg" alt="Chandrashekhar S — Data Science, Python, Machine Learning" width="100%" />
 
 <a href="https://github.com/Chandrashekhar-S">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=F2C14E&center=true&vCenter=true&width=560&lines=Computer+Science+%26+Engineering+(Data+Science)+Graduate;Python+Developer;SQL+%C2%B7+Machine+Learning;Data+Analytics;Open+to+Opportunities" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=F2C14E&center=true&vCenter=true&width=560&lines=CSE+(Data+Science)+Graduate;Python+Developer;SQL+%C2%B7+Machine+Learning;Data+Analytics;Open+to+Opportunities" alt="Typing animation" />
 </a>
 
 <br/>
