@@ -10,7 +10,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=170&section=header&text=Chandrashekhar%20S&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Python%20%C2%B7%20Machine%20Learning&descSize=16&descAlignY=60" alt="Chandrashekhar S banner" width="100%" />
 
 <a href="https://github.com/Chandrashekhar-S">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=9D9AE0&center=true&vCenter=true&width=560&lines=Computer+Science+%26+Engineering+(Data+Science)+Graduate;Python+Developer;SQL+%C2%B7+Machine+Learning;Data+Analytics;Open+to+Opportunities" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=9D9AE0&center=true&vCenter=true&width=560&lines=CSE+(Data+Science)+Graduate;Python+Developer;SQL+%C2%B7+Machine+Learning;Data+Analytics;Open+to+Opportunities" alt="Typing animation" />
 </a>
 
 <br/>
