@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" width="220" height="170" role="img" aria-label="Cat with a swishing tail">
+  <!-- tail -->
+  <g>
+    <path d="M160 132 C 200 130, 214 98, 196 78" fill="none" stroke="#3b4046" stroke-width="13" stroke-linecap="round"/>
+    <animateTransform attributeName="transform" type="rotate" values="0 160 132;-10 160 132;6 160 132;0 160 132" dur="3.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- body -->
+  <ellipse cx="108" cy="130" rx="68" ry="34" fill="#3b4046"/>
+  <ellipse cx="68" cy="156" rx="17" ry="9" fill="#2f3438"/>
+  <ellipse cx="108" cy="158" rx="17" ry="9" fill="#2f3438"/>
+
+  <!-- ears -->
+  <polygon points="66,70 74,24 108,56" fill="#3b4046"/>
+  <polygon points="150,70 142,24 108,56" fill="#3b4046"/>
+  <polygon points="75,64 79,38 98,58" fill="#C9B8B8"/>
+  <polygon points="141,64 137,38 118,58" fill="#C9B8B8"/>
+
+  <!-- head -->
+  <ellipse cx="108" cy="82" rx="46" ry="38" fill="#3b4046"/>
+
+  <!-- eyes -->
+  <ellipse cx="90" cy="82" rx="12" ry="10" fill="#F2C14E">
+    <animate attributeName="ry" values="10;10;1;10;10" keyTimes="0;0.88;0.93;0.98;1" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="126" cy="82" rx="12" ry="10" fill="#F2C14E">
+    <animate attributeName="ry" values="10;10;1;10;10" keyTimes="0;0.88;0.93;0.98;1" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="90" cy="82" rx="2" ry="7" fill="#0d1117"/>
+  <ellipse cx="126" cy="82" rx="2" ry="7" fill="#0d1117"/>
+  <polygon points="77,71 101,71 101,80" fill="#3b4046"/>
+  <polygon points="139,71 115,71 115,80" fill="#3b4046"/>
+
+  <!-- nose + whiskers -->
+  <ellipse cx="108" cy="96" rx="3.4" ry="2.4" fill="#C9B8B8"/>
+  <g stroke="#EFE8D8" stroke-width="1.2" opacity="0.35" stroke-linecap="round">
+    <line x1="80" y1="98" x2="52" y2="93"/>
+    <line x1="80" y1="103" x2="54" y2="107"/>
+    <line x1="136" y1="98" x2="164" y2="93"/>
+    <line x1="136" y1="103" x2="162" y2="107"/>
+  </g>
+</svg>

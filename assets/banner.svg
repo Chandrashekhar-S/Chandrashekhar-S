@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Chandrashekhar S banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#171b21"/>
+      <stop offset="1" stop-color="#2a2e34"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7D774"/>
+      <stop offset="1" stop-color="#E0A82E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="260" fill="url(#bg)"/>
+
+  <!-- faint code, echoing the LinkedIn banner -->
+  <g font-family="'Fira Code','Courier New',monospace" font-size="15" fill="#EFE8D8" opacity="0.13">
+    <text x="640" y="48">model.fit(X, y)</text>
+    <text x="600" y="78">&gt;&gt;&gt; def hello_world():</text>
+    <text x="638" y="102">print("Hello, World!")</text>
+    <text x="62" y="232">python | sql | machine learning</text>
+    <text x="400" y="232">SELECT * FROM data;</text>
+  </g>
+
+  <!-- title -->
+  <text x="60" y="118" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="url(#gold)">Chandrashekhar S</text>
+  <text x="62" y="158" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#EFE8D8" opacity="0.85">Data Science  ·  Python  ·  Machine Learning</text>
+  <rect x="62" y="176" width="90" height="3" rx="1.5" fill="#E0A82E"/>
+
+  <!-- peeking cat -->
+  <g>
+    <polygon points="775,205 788,128 842,178" fill="#3b4046"/>
+    <polygon points="925,205 912,128 858,178" fill="#3b4046"/>
+    <polygon points="788,196 796,148 828,180" fill="#C9B8B8"/>
+    <polygon points="912,196 904,148 872,180" fill="#C9B8B8"/>
+    <ellipse cx="850" cy="262" rx="98" ry="88" fill="#3b4046"/>
+
+    <!-- eyes -->
+    <ellipse cx="818" cy="226" rx="21" ry="17" fill="#F2C14E">
+      <animate attributeName="ry" values="17;17;1.5;17;17" keyTimes="0;0.9;0.94;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="882" cy="226" rx="21" ry="17" fill="#F2C14E">
+      <animate attributeName="ry" values="17;17;1.5;17;17" keyTimes="0;0.9;0.94;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="818" cy="226" rx="3.2" ry="12" fill="#0d1117">
+      <animate attributeName="ry" values="12;12;1;12;12" keyTimes="0;0.9;0.94;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="882" cy="226" rx="3.2" ry="12" fill="#0d1117">
+      <animate attributeName="ry" values="12;12;1;12;12" keyTimes="0;0.9;0.94;0.98;1" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- grumpy lids -->
+    <polygon points="795,206 841,206 841,221" fill="#3b4046"/>
+    <polygon points="905,206 859,206 859,221" fill="#3b4046"/>
+
+    <!-- nose + whiskers -->
+    <ellipse cx="850" cy="248" rx="5" ry="3.5" fill="#C9B8B8"/>
+    <g stroke="#EFE8D8" stroke-width="1.4" opacity="0.35" stroke-linecap="round">
+      <line x1="800" y1="252" x2="760" y2="246"/>
+      <line x1="800" y1="258" x2="762" y2="262"/>
+      <line x1="900" y1="252" x2="940" y2="246"/>
+      <line x1="900" y1="258" x2="938" y2="262"/>
+    </g>
+  </g>
+</svg>
