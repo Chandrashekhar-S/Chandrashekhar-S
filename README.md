@@ -182,7 +182,7 @@ Python and SQL to explore data and find patterns.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Chandrashekhar-S/studysphere">studysphere</a></h3>
-      <p>Public repository — description coming soon.</p>
+      <p>Private repository — description coming soon.</p>
       <br/>
       <a href="https://github.com/Chandrashekhar-S/studysphere"><img src="https://img.shields.io/badge/View%20Repo-F2C14E?style=flat-square&logo=github&logoColor=0d1117" alt="View repo" /></a>
     </td>
