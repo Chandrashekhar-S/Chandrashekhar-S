@@ -1,5 +1,5 @@
 <!-- ============================================================
-  Self-contained README: no local image files needed.
+  Images live in /assets on the main branch (banner.svg, cat.svg, divider.svg) - upload that folder or they will not load.
   Palette (from the profile cat): gold F2C14E / E0A82E, charcoal 3b4046,
   cream EFE8D8, dusty pink C9B8B8, background 0d1117
   - Headings have no emoji on purpose, so the nav-bar anchors work
@@ -9,17 +9,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3b4046&height=190&section=header&text=Chandrashekhar%20S&fontSize=44&fontColor=F2C14E&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Python%20%C2%B7%20Machine%20Learning&descSize=16&descColor=EFE8D8&descAlignY=60" alt="Chandrashekhar S banner" width="100%" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/banner.svg" alt="Chandrashekhar S — Data Science, Python, Machine Learning" width="100%" />
 
 <a href="https://github.com/Chandrashekhar-S">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=F2C14E&center=true&vCenter=true&width=600&lines=CSE+(Data+Science)+Graduate;Python+Developer;SQL+%C2%B7+Machine+Learning;Data+Analytics;Open+to+Opportunities" alt="Typing animation" />
 </a>
-
-<pre>
-  /\_/\
- ( -.- )   a slightly unimpressed cat
-  &gt; ^ &lt;    approves this portfolio
-</pre>
 
 <a href="https://www.linkedin.com/in/chandrashekhar-s-643606362/"><img src="https://img.shields.io/badge/LinkedIn-Connect-F2C14E?style=for-the-badge&logo=linkedin&logoColor=0d1117&labelColor=3b4046" alt="LinkedIn" /></a>
 <a href="https://github.com/Chandrashekhar-S"><img src="https://img.shields.io/badge/GitHub-Follow-F2C14E?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=3b4046" alt="GitHub" /></a>
@@ -41,13 +35,22 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## About
 
-Hi, I'm **Chandrashekhar** — a Computer Science & Engineering (Data Science) graduate from **Sri Siddhartha Institute of Technology**, based in the Greater Bengaluru Area.
-
-I use **Python** and **SQL** to build machine learning projects and turn data into insight. Currently open to **on-site and hybrid** roles.
+<table>
+  <tr>
+    <td valign="middle">
+      Hi, I'm <b>Chandrashekhar</b> — a Computer Science &amp; Engineering (Data Science) graduate from <b>Sri Siddhartha Institute of Technology</b>, based in the Greater Bengaluru Area.
+      <br/><br/>
+      I use <b>Python</b> and <b>SQL</b> to build machine learning projects and turn data into insight. Currently open to <b>on-site and hybrid</b> roles.
+    </td>
+    <td align="center" valign="middle" width="240">
+      <img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/cat.svg" width="200" alt="A grumpy little cat" />
+    </td>
+  </tr>
+</table>
 
 | | |
 |:--|:--|
@@ -70,7 +73,7 @@ I use **Python** and **SQL** to build machine learning projects and turn data in
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## Pick your path
 
@@ -107,7 +110,7 @@ I use **Python** and **SQL** to build machine learning projects and turn data in
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -125,7 +128,7 @@ I use **Python** and **SQL** to build machine learning projects and turn data in
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## What I Work On
 
@@ -153,7 +156,7 @@ Python and SQL to explore data and find patterns.
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## Projects
 
@@ -192,7 +195,7 @@ Python and SQL to explore data and find patterns.
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## GitHub Analytics
 
@@ -219,7 +222,7 @@ them, for example:
 - 🏅 **Award / hackathon** — Details, Year
 ============================================================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## FAQ
 
@@ -255,7 +258,7 @@ Send a message on [LinkedIn](https://www.linkedin.com/in/chandrashekhar-s-643606
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## Dev Quote of the Moment
 
@@ -267,7 +270,7 @@ Send a message on [LinkedIn](https://www.linkedin.com/in/chandrashekhar-s-643606
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=E0A82E&height=2&section=header" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/divider.svg" width="100%" alt="" />
 
 ## Let's Connect
 
@@ -275,6 +278,8 @@ Send a message on [LinkedIn](https://www.linkedin.com/in/chandrashekhar-s-643606
 
 <a href="https://www.linkedin.com/in/chandrashekhar-s-643606362/"><img src="https://img.shields.io/badge/LinkedIn-Chandrashekhar%20S-F2C14E?style=for-the-badge&logo=linkedin&logoColor=0d1117&labelColor=3b4046" alt="LinkedIn" /></a>
 <a href="https://github.com/Chandrashekhar-S"><img src="https://img.shields.io/badge/GitHub-Chandrashekhar--S-F2C14E?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=3b4046" alt="GitHub" /></a>
+
+<img src="https://raw.githubusercontent.com/Chandrashekhar-S/Chandrashekhar-S/main/assets/cat.svg" width="120" alt="Cat" />
 
 <sub><i>Curiosity didn't kill the cat — it trained the model.</i> 🐾</sub>
 
